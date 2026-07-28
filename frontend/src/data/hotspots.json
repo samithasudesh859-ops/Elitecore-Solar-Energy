@@ -1,0 +1,26 @@
+[
+  {
+    "id": "solar",
+    "meshName": "solar",
+    "name": "Solar Array System",
+    "defaultPosition": [1.5, 3.3, 1.0],
+    "type": "solar",
+    "color": "emerald"
+  },
+  {
+    "id": "inverter",
+    "meshName": "inverter",
+    "name": "Hybrid Inverter Unit",
+    "defaultPosition": [1.1, 0.8, 1.1],
+    "type": "inverter",
+    "color": "blue"
+  },
+  {
+    "id": "ev",
+    "meshName": "ev",
+    "name": "EV Smart Charging Station",
+    "defaultPosition": [-1.8, 0.4, 1.6],
+    "type": "ev",
+    "color": "purple"
+  }
+]
